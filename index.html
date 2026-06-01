@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+
+
+<form onsubmit="addingToPlate(event)">
+
+<input type="number" id="redSpectrumColor" placeholder="Red Spectrum plate (0-255)"  required min="0" max="255">
+<input type="number" id="greenSpectrumColor" placeholder="Green Spectrum plate (0-255)"  required min="0" max="255">
+<input type="number" id="blueSpectrumColor" placeholder="Blue Spectrum plate (0-255)"  required min="0" max="255"> 
+
+<button type="submit">Adding to Color Plate</button>
+
+</form>
+
+
+<table>
+
+<thead>
+  <tr> 
+
+<th>Red Color</th>
+<th>Green Color</th>
+<th>Blue Color</th>
+<th>Input Color of 3</th>
+<th>Time choosing color</th>
+
+</tr>
+
+</thead>
+
+
+ <tbody id="colorTableBody"> </tbody>
+
+</table>
+
+<p id="rowCountDisplay"></p>
+
+</body>
+
+</html>
